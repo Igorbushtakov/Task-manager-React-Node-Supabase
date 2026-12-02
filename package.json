@@ -1,0 +1,13 @@
+{
+  "name": "react-node-supabase-task-manager",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Task manager: React + Express + Supabase (Auth and Postgres)",
+  "license": "MIT",
+  "scripts": {
+    "dev": "pnpm -r --parallel dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test"
+  }
+}
